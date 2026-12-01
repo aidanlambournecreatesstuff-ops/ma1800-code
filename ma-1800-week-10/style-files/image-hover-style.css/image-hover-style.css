@@ -1,0 +1,46 @@
+body{
+    font-family: monospace;
+    font-size: 2rem;
+}
+
+#content {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.image-container{
+    width: 300px;
+    position: relative;
+    display: inline-block;
+}
+
+.image-container img {
+    width: 100%;
+}
+
+.hidden{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    z-index: 9;
+    cursor: pointer;
+}
+
+.hidden:hover{
+    animation: fadein 1s linear forwards;
+}
+
+.hidden:not(:hover) {
+    animation: fadeout 2s linear forwards;
+}
+
+@keyframes fadein {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+@keyframes fadeout {
+    0% {opacity: 1;}
+    100% {opacity: 0;}
+}
